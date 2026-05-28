@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple and modern calculator built with vanilla JavaScript">
+    <title>Calculator</title>
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="/styles/index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300&family=Roboto:wght@300&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="titles">
+        <h1>Calculator</h1>
+        <h2>By <span class="name">Lucas Adan</span></h2>
+    </div>
+    <main class="calculator" role="application" aria-label="Calculator">
+        <input type="text" id="pantalla" readonly value="0" aria-label="Calculator display" aria-live="polite">
+        <div class="button-grid">
+            <button type="button" class="btn btn-clear btn-wide" data-action="clear" aria-label="Clear">C</button>
+            <button type="button" class="btn btn-special" data-action="backspace" aria-label="Delete last character">&#8592;</button>
+            <button type="button" class="btn btn-special" data-value="/" aria-label="Divide">/</button>
+            
+            <button type="button" class="btn" data-value="7">7</button>
+            <button type="button" class="btn" data-value="8">8</button>
+            <button type="button" class="btn" data-value="9">9</button>
+            <button type="button" class="btn btn-special" data-value="*" aria-label="Multiply">×</button>
+            
+            <button type="button" class="btn" data-value="4">4</button>
+            <button type="button" class="btn" data-value="5">5</button>
+            <button type="button" class="btn" data-value="6">6</button>
+            <button type="button" class="btn btn-special" data-value="-" aria-label="Subtract">−</button>
+            
+            <button type="button" class="btn" data-value="1">1</button>
+            <button type="button" class="btn" data-value="2">2</button>
+            <button type="button" class="btn" data-value="3">3</button>
+            <button type="button" class="btn btn-special" data-value="+" aria-label="Add">+</button>
+            
+            <button type="button" class="btn btn-zero btn-wide" data-value="0">0</button>
+            <button type="button" class="btn btn-special" data-value="." aria-label="Decimal point">.</button>
+            <button type="button" class="btn btn-result" data-action="calculate" aria-label="Calculate result">=</button>
+        </div>
+    </main>
+    <footer class="instructions">
+        <h3>Instructions:</h3>
+        <p>Click the number buttons, then use the operator buttons to perform the desired operation.</p>
+    </footer>
+
+    <script src="/js/script.js" defer></script>
+</body>
+
+</html>
